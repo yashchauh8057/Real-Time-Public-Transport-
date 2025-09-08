@@ -1,0 +1,108 @@
+html, body, #app-container {
+  height: 100%;
+  margin: 0;
+  display: flex;
+  font-family: Arial, sans-serif;
+}
+
+#map {
+  width: 75%;
+  height: 100vh;
+}
+
+#dashboard {
+  width: 25%;
+  background: #f7f9fc;
+  padding: 20px;
+  box-sizing: border-box;
+  overflow-y: auto;
+  border-left: 1px solid #ddd;
+}
+
+#dashboard h2 {
+  margin-top: 0;
+  font-weight: 600;
+  color: #333;
+}
+
+label {
+  display: block;
+  margin-top: 1em;
+  font-weight: 600;
+  color: #555;
+}
+
+input[type="text"] {
+  width: 100%;
+  padding: 8px;
+  margin-top: 0.3em;
+  box-sizing: border-box;
+  border: 1px solid #aaa;
+  border-radius: 4px;
+  font-size: 14px;
+}
+
+.search-results {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  max-height: 150px;
+  overflow-y: auto;
+  border: 1px solid #ccc;
+  border-radius: 0 0 4px 4px;
+  cursor: pointer;
+  background: white;
+  font-size: 14px;
+}
+
+.search-results li {
+  padding: 6px 12px;
+  border-bottom: 1px solid #eee;
+}
+
+.search-results li:hover {
+  background: #ddeeff;
+}
+
+#route-info {
+  margin-top: 20px;
+  font-weight: bold;
+  color: #333;
+}
+html, body {
+  height: 100%;
+  margin: 0;
+  padding: 0;
+}
+#app-container {
+  display: flex;
+  height: 100vh;
+  width: 100vw;
+}
+#map {
+  width: 75vw;            /* 75% of the viewport width */
+  height: 100vh;
+}
+#dashboard {
+  width: 25vw;            /* 25% of the viewport width */
+  height: 100vh;
+  background: #f7f9fc;
+  padding: 24px 18px 12px 18px;
+  box-sizing: border-box;
+  overflow-y: auto;
+  border-left: 1px solid #ddd;
+  display: flex;
+  flex-direction: column;
+}
+.search-results {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  max-height: 150px;
+  overflow-y: auto;
+  border: 1px solid #ccc;
+  border-radius: 0 0 4px 4px;
+  cursor: pointer;
+  background: white;
+  font-size: 14px;
+}

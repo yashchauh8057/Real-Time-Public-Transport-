@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>Bus Route Dashboard with Optional Live Location</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.3/dist/leaflet.css" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<div id="app-container">
+  <div id="map"></div>
+
+  <div id="dashboard">
+    <h2>Route Dashboard</h2>
+
+    <label>
+      <input type="checkbox" id="use-live-location" checked />
+      Use my current location as Starting Point
+    </label>
+
+    <label for="start-search">Starting Point:</label>
+    <input type="text" id="start-search" placeholder="Search start location" autocomplete="off" disabled />
+    <ul id="start-results" class="search-results"></ul>
+
+    <label for="middle-search">Middle Point (Optional):</label>
+    <input type="text" id="middle-search" placeholder="Search middle location" autocomplete="off" />
+    <ul id="middle-results" class="search-results"></ul>
+
+    <label for="end-search">Ending Point:</label>
+    <input type="text" id="end-search" placeholder="Search end location" autocomplete="off" />
+    <ul id="end-results" class="search-results"></ul>
+
+    <div id="route-info"></div>
+  </div>
+</div>
+
+
+<script src="https://unpkg.com/leaflet@1.9.3/dist/leaflet.js"></script>
+<script src="script.js"></script>
+
+</body>
+</html>
